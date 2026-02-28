@@ -14,7 +14,7 @@ def smtp_client(port=1025, mailserver='127.0.0.1'):
     clientSocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     clientSocket.connect((mailserver, port))
     rec1 = clientSocket.recv(1024)
-    print(rec1.decode())
+    
 
 
     # Fill in end
